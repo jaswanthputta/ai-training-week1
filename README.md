@@ -1,1 +1,1 @@
-# Python and Matplotlib Project
+# AI Training Week 1
